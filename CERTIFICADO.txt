@@ -1,0 +1,3 @@
+DashMix release
+RSA 3072
+Signer #1 certificate SHA-256 digest: 712634aca4d22d01bc459d7cb878f18b7f084141b2810afd003dbc610d6ce66f
