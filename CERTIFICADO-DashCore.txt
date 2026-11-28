@@ -1,0 +1,2 @@
+DashCore release
+Signer #1 certificate SHA-256 digest: c44f2766257f7fac1fdb107f06d1ac51cfaf6821cff24cc61d3430d1469fbed4
