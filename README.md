@@ -18,11 +18,11 @@ Al salir de la app se suspenden el escaneo, el análisis y las nuevas mezclas, s
 
 ## Vehículo y colores de DashCore
 
-Para compartir el vehículo y el color, instala también la actualización de enlace de DashCore disponible en la publicación 1.2.0. DashCore requiere Android 7.0 o posterior. Abre DashCore y selecciona tu vehículo, después abre DashMix. Puedes desactivar la adaptación de colores desde Ajustes.
+Para compartir el vehículo y el color, utiliza DashCore 1.0.1, que ya incorpora el enlace. DashCore requiere Android 7.0 o posterior. Abre DashCore y selecciona tu vehículo, después abre DashMix. Puedes desactivar la adaptación de colores desde Ajustes.
 
-[Actualizar DashCore de 32 bits](https://github.com/FRITO-SALAMI/DashMix/releases/download/v1.2.0/DashCore-2.0.3-enlace-DashMix-arm32.apk)
+[Actualizar DashCore de 32 bits](https://github.com/FRITO-SALAMI/DashCore/releases/download/v1.0.1/DashCore-1.0.1-32bit.apk)
 
-[Actualizar DashCore de 64 bits](https://github.com/FRITO-SALAMI/DashMix/releases/download/v1.2.0/DashCore-2.0.3-enlace-DashMix-arm64.apk)
+[Actualizar DashCore de 64 bits](https://github.com/FRITO-SALAMI/DashCore/releases/download/v1.0.1/DashCore-1.0.1-64bit.apk)
 
 ## Instalar
 
